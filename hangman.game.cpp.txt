@@ -1,0 +1,1358 @@
+#include<iostream>
+#include<stdlib.h>
+using namespace std;
+void abc();
+int main()
+{
+	int a=0;
+	cout << "******************************" << endl;
+	cout << "|     WELCOME TO HAMGMAN      |" << endl;
+	cout << "******************************" << endl;
+	cout << "1) Start Game" << endl;
+	cout << "2) End Game" << endl;
+	cout << endl;
+	cout << "Enter Your choice:";
+	cin >> a;
+
+
+
+	if (a == 1) {
+		system("cls");
+		abc();
+	}
+	else {
+
+		cout << "bye:)";
+	}
+
+	cout << endl;
+	system("Pause");
+	return 0;
+}
+void abc() {
+		    system("cls");
+	int value = 0;
+	int score = 0;
+	cout << "How Many time you wanna play (1-10)";
+	cin >> value;
+	while (value >10)
+	{
+		cout << "Enter valid value: ";
+		cin >> value;
+	}
+	system("cls");
+	if (value == 1) {
+		char arr3[5] = { 'c','a','k','e','\0' };
+		char arr4[5];
+		int i;
+		cout << endl;
+		cout << "1) A delicious treat enjoyed on special occasions:      Hint: words" << endl;                                                       
+		cout << "Enter Guess: ";
+		cin >> arr4;
+		for (i=0; i < 4; i++)
+			if (arr3[i] != arr4[i])
+			{
+				cout << "your guess was wrong"<<endl;
+				break;
+			}
+		if (i == 4)
+		{
+			cout << "your guess was right"<<endl;
+			score++;
+		}
+	cout << "Final score: " << score << endl;
+	}
+		if (value == 2)
+		{
+		char arr1[5] = { 'm','o','o','n','\0' };
+		char arr2[5];
+		int i;
+		cout << endl;
+		cout << "1) A celestial body that lights up at night:      Hint: words 4" << endl;
+		cout << "Enter Guess: ";
+		cin >> arr2;
+				system("cls");
+
+		for (i=0; i < 4; i++)
+			if (arr1[i] != arr2[i])
+				
+
+			{
+						
+
+				cout << "your guess was wrong"<<endl;
+				break;
+			}
+		if (i == 4)
+		{
+			cout << "your guess was right"<<endl;
+			score++;
+		}
+	
+		char arr5[6] = { 'w','a','t','c','h','\0' };
+		char arr6[6];
+		int j;
+		cout << endl;
+		cout << "2) An essential accessory for keeping time:     Hint: words 5" << endl;
+
+		cout << "Enter Guess: ";
+		cin >> arr6;
+				system("cls");
+
+		for (j=0; j < 5; j++)
+			if (arr5[j] != arr6[j])
+			
+			{
+						
+
+				cout << "your guess was wrong"<<endl;
+				break;
+			}
+		if ( j== 5)
+		{
+			cout << "your guess was right"<<endl;
+			score++;
+		}
+		cout << "Final score: " << score++ << endl;
+		
+	}
+		if (value == 3)
+			{
+				
+		char arr1[8] = { 'g','i','r','a','f','f','e','\0' };
+		char arr2[8];
+		int i;
+		cout << endl;
+		cout << "1) This creature is known for long neck and spots:      Hint: words 7 " << endl;
+		cout << "Enter Guess: ";
+		
+		cin >> arr2;
+			system("cls");
+
+		for (i=0; i < 7; i++)
+		
+		
+			if (arr1[i] != arr2[i])
+			
+			{
+		
+
+				cout << "your guess was wrong"<<endl;
+				break;
+			}
+		if (i == 7)
+		{
+			cout << "your guess was right"<<endl;
+			score++;
+		}
+	
+		
+
+		char arr5[7] = { 'v','i','o','l','i','n','\0' };
+		char arr6[7];
+		int j;
+		cout << endl;
+		cout << "2) A musical instrument often played in orchestras:      Hint: words 6" << endl;
+
+		cout << "Enter Guess: ";
+		cin >> arr6;
+				system("cls");
+
+		for (j=0; j < 6; j++)
+			if (arr5[j] != arr6[j])
+			
+			{
+				cout << "your guess was wrong"<<endl;
+				break;
+			}
+		if ( j== 6)
+		{
+			cout << "your guess was right"<<endl;
+			
+		score++;
+		
+		}
+		
+
+		char arr7[8] = { 'b','i','c','y','c','l','e','\0' };
+		char arr8[8];
+		int y;
+		cout << endl;
+		cout << "3) A popular mode of transportation with two wheels:      Hint: words 7" << endl;
+
+		cout << "Enter Guess: ";
+		cin >> arr8;
+				system("cls");
+
+		for (y=0; y < 7; y++)
+			if (arr7[y] != arr8[y])
+			{
+				cout << "your guess was wrong"<<endl;
+				break;
+			}
+		if ( y== 7)
+		{
+			cout << "your guess was right"<<endl;
+			score++;
+		
+	}
+
+
+		cout << "Final score: " << score << endl;
+	}
+			if (value == 4)
+			{
+						
+
+		char arr1[9] = { 'f','e','b','r','u','a','r','y','\0' };
+		char arr2[9];
+		int i;
+		cout << endl;
+		cout << "1) Shortest month of the year:      Hint: words 8" << endl;
+		cout << "Enter Guess: ";
+		cin >> arr2;
+				system("cls");
+
+		for (i=0; i < 8; i++)
+			if (arr1[i] != arr2[i])
+			{
+				cout << "your guess was wrong"<<endl;
+				break;
+			}
+		if (i == 8)
+		{
+			cout << "your guess was right"<<endl;
+			score++;
+		}
+	
+				
+
+		char arr5[9] = { 's','h','e','r','l','o','c','k','\0' };
+		char arr6[9];
+		int j;
+		cout << endl;
+		cout << "2) A famous fictional detective:      Hint: words 8" << endl;
+
+		cout << "Enter Guess: ";
+		cin >> arr6;
+				system("cls");
+
+		for (j=0; j < 8; j++)
+			if (arr5[j] != arr6[j])
+			{
+				cout << "your guess was wrong"<<endl;
+				break;
+			}
+		if ( j== 8)
+		{
+			cout << "your guess was right"<<endl;
+			
+		score++;
+		
+		}
+		
+
+		char arr7[8] = { 's','w','e','a','t','e','r','\0' };
+		char arr8[8];
+		int y;
+		cout << endl;
+		cout << "3) A warm item of cloth often worn in cold season:      Hint: words 7" << endl;
+
+		cout << "Enter Guess: ";
+		cin >> arr8;
+				system("cls");
+
+		for (y=0; y < 7; y++)
+			if (arr7[y] != arr8[y])
+			{
+				cout << "your guess was wrong"<<endl;
+				break;
+			}
+		if ( y== 7)
+		{
+			cout << "your guess was right"<<endl;
+			score++;
+		
+	}
+			
+
+		char arr9[6] = {'b','r','u','s','h','\0' };
+		char arr10[6];
+		int p;
+		cout << endl;
+		cout << "4) A tool with bristles used to maintain dental hygeine:      Hint: words 5" << endl;
+		cout << "Enter Guess: ";
+		cin >> arr10;
+				system("cls");
+
+		for (p=0; p < 5; p++)
+			if (arr9[p] != arr10[p])
+			{
+				cout << "your guess was wrong"<<endl;
+				break;
+			}
+		if ( p== 5)
+		{
+			cout << "your guess was right"<<endl;
+			score++;
+		
+			
+
+	}
+		cout << "Final score: " << score << endl;
+}
+	if (value == 5)
+			{
+		char arr1[5] = { 's','o','f','a','\0' };
+		char arr2[5];
+		int i;
+		cout << endl;
+		cout << "1) A piece of furniture designed for sitting:      Hint: words 4" << endl;
+		cout << "Enter Guess: ";
+		cin >> arr2;
+						system("cls");
+
+		for (i=0; i < 4; i++)
+			if (arr1[i] != arr2[i])
+			{
+				cout << "your guess was wrong"<<endl;
+				break;
+			}
+		if (i == 4)
+		{
+			cout << "your guess was right"<<endl;
+			score++;
+		}
+	
+
+		char arr5[4] = { 'd','o','g','\0' };
+		char arr6[4];
+		int j;
+		cout << endl;
+		cout << "2) A four legged animal, known for its loyalty:      Hint: words 3" << endl;
+
+		cout << "Enter Guess: ";
+		cin >> arr6;
+						system("cls");
+
+		for (j=0; j < 3; j++)
+			if (arr5[j] != arr6[j])
+			{
+				cout << "your guess was wrong"<<endl;
+				break;
+			}
+		if ( j== 3)
+		{
+			cout << "your guess was right"<<endl;
+			
+		score++;
+		
+		}
+
+
+		char arr7[10] = { 'b','u','t','t','e','r','f','l','y','\0' };
+		char arr8[10];
+		int y;
+		cout << endl;
+		cout << "3) A flyig insect with colorful wings:      Hint: words 9" << endl;
+
+		cout << "Enter Guess: ";
+		cin >> arr8;
+						system("cls");
+
+		for (y=0; y < 9; y++)
+			if (arr7[y] != arr8[y])
+			{
+				cout << "your guess was wrong"<<endl;
+				break;
+			}
+		if ( y== 9)
+		{
+			cout << "your guess was right"<<endl;
+			score++;
+		
+	}
+		char arr9[5] = { 'r','a','i','n','\0' };
+		char arr10[5];
+		int p;
+		cout << endl;
+		cout << "4) A natural pehnomenon where water droplets fall from the sky:      Hint: words 4" << endl;
+
+		cout << "Enter Guess: ";
+		cin >> arr10;
+						system("cls");
+
+		for (p=0; p < 4; p++)
+			if (arr9[p] != arr10[p])
+			{
+				cout << "your guess was wrong"<<endl;
+				break;
+			}
+		if ( p== 4)
+		{
+			cout << "your guess was right"<<endl;
+			score++;
+		
+	
+	}
+
+		char arr11[8] = { 'p','h','o','e','n','i','x','\0' };
+		char arr12[8];
+		int q;
+		cout << endl;
+		cout << "5) A mythical bird that has the ability to rise from its own ashes:      Hint: words 7" << endl;
+
+		cout << "Enter Guess: ";
+		cin >> arr10;
+						system("cls");
+
+		for (q=0; q < 7; q++)
+			if (arr11[y] != arr12[y])
+			{
+				cout << "your guess was wrong"<<endl;
+				break;
+			}
+		if ( q== 7)
+		{
+			cout << "your guess was right"<<endl;
+			score++;
+	
+}
+	cout << "Final score: " << score << endl;
+}
+if (value == 6)
+			{
+		char arr1[8] = { 'e','c','l','i','p','s','e','\0' };
+		char arr2[8];
+		int i;
+		cout << endl;
+		cout << "1) A celestial event where moon partially or completely covers the sun:      Hint: words 7" << endl;
+		cout << "Enter Guess: ";
+		cin >> arr2;
+						system("cls");
+
+		for (i=0; i < 7; i++)
+			if (arr1[i] != arr2[i])
+			{
+								cout << "your guess was wrong"<<endl;
+
+				break;
+			}
+		if (i == 7)
+		{
+			cout << "your guess was right"<<endl;
+			score++;
+		}
+
+		
+		char arr5[8] = { 'c','o','m','p','a','s','s','\0' };
+		char arr6[8];
+		int j;
+		cout << endl;
+		cout << "2) handheld device used for navigating and finding directions:      Hint: words 7" << endl;
+
+		cout << "Enter Guess: ";
+		cin >> arr6;
+						system("cls");
+
+		for (j=0; j < 7; j++)
+			if (arr5[j] != arr6[j])
+			{
+				cout << "your guess was wrong"<<endl;
+				break;
+			}
+		if ( j== 7)
+		{
+			cout << "your guess was right"<<endl;
+			
+		score++;
+		
+		}
+
+		char arr7[7] = { 'w','i','z','a','r','d','\0' };
+		char arr8[7];
+		int y;
+		cout << endl;
+		cout << "3) A fictional character with supernatural abilities:      Hint: words" << endl;
+
+		cout << "Enter Guess: ";
+		cin >> arr8;
+						system("cls");
+
+		for (y=0; y < 6; y++)
+			if (arr7[y] != arr8[y])
+			{
+				cout << "your guess was wrong"<<endl;
+				break;
+			}
+		if ( y== 6)
+		{
+			cout << "your guess was right"<<endl;
+			score++;
+		
+	}
+
+		char arr9[9] = { 'f','e','s','t','i','v','a','l','\0' };
+		char arr10[9];
+		int p;
+		cout << endl;
+		cout << "4) A festive and lively gathering of people:      Hint: words 8" << endl;
+
+		cout << "Enter Guess: ";
+		cin >> arr10;
+						system("cls");
+
+		for (p=0; p < 8; p++)
+			if (arr9[p] != arr10[p])
+			{
+				cout << "your guess was wrong"<<endl;
+				break;
+			}
+		if ( p== 8)
+		{
+			cout << "your guess was right"<<endl;
+			score++;
+		
+	
+	}
+
+		char arr11[5] = { 'c','h','a','t','\0' };
+		char arr12[5];
+		int q;
+		cout << endl;
+		cout << "5) A popular social activity involving the change of messages:      Hint: words 4" << endl;
+
+		cout << "Enter Guess: ";
+		cin >> arr10;
+						system("cls");
+
+		for (q=0; q < 4; q++)
+			if (arr11[q] != arr12[q])
+			{
+				cout << "your guess was wrong"<<endl;
+				break;
+			}
+		if ( q== 4)
+		{
+			cout << "your guess was right"<<endl;
+			score++;
+	
+}
+
+	char arr13[6] = { 's','c','a','r','f','\0' };
+		char arr14[6];
+		int k;
+		cout << endl;
+		cout << "6) A classic versatile accessory worn around the neck for warmth and style:      Hint: words 5" << endl;
+
+		cout << "Enter Guess: ";
+		cin >> arr14;
+		for (k=0; k < 5; k++)
+			if (arr13[k] != arr14[k])
+			{
+				cout << "your guess was wrong"<<endl;
+				break;
+			}
+		if ( k== 5)
+		{
+			cout << "your guess was right"<<endl;
+			score++;
+	
+	
+}
+cout << "Final score: " << score << endl;
+}
+if (value == 7)
+			{
+
+		char arr1[4] = { 't','e','a','\0' };
+		char arr2[4];
+		int i;
+		cout << endl;
+		cout << "1) A warm and comforting beverage made by infusing hot water and dried tea leaves:      Hint: words 3" << endl;
+		cout << "Enter Guess: ";
+		cin >> arr2;
+						system("cls");
+
+		for (i=0; i < 3; i++)
+			if (arr1[i] != arr2[i])
+			{
+				cout << "your guess was wrong"<<endl;
+				break;
+			}
+		if (i == 3)
+		{
+			cout << "your guess was right"<<endl;
+			score++;
+		}
+	
+
+		char arr5[8] = { 'l','a','n','t','e','r','n','\0' };
+		char arr6[8];
+		int j;
+		cout << endl;
+		cout << "2) A festive and decorative item often hung during celebrations, made of colorful paper:      Hint: words 7" << endl;
+
+		cout << "Enter Guess: ";
+		cin >> arr6;
+						system("cls");
+
+		for (j=0; j < 7; j++)
+			if (arr5[j] != arr6[j])
+			{
+				cout << "your guess was wrong"<<endl;
+				break;
+			}
+		if ( j== 7)
+		{
+			cout << "your guess was right"<<endl;
+			
+		score++;
+		
+		}
+
+		char arr7[8] = { 'm','o','n','o','p','l','y','\0' };
+		char arr8[8];
+		int y;
+		cout << endl;
+		cout << "3) A popular board game where players build and develope properties to accumulate wealth:      Hint: words 7" << endl;
+
+		cout << "Enter Guess: ";
+		cin >> arr8;
+						system("cls");
+
+		for (y=0; y < 7; y++)
+			if (arr7[y] != arr8[y])
+			{
+				cout << "your guess was wrong"<<endl;
+				break;
+			}
+		if ( y== 7)
+		{
+			cout << "your guess was right"<<endl;
+			score++;
+		
+	}
+
+		char arr9[9] = { 'n','o','t','e','b','o','o','k','\0' };
+		char arr10[9];
+		int p;
+		cout << endl;
+		cout << "4) A small handheld device used for capturing and storing notes, drawings and sketches:      Hint: words 8" << endl;
+
+		cout << "Enter Guess: ";
+		cin >> arr10;
+						system("cls");
+
+		for (p=0; p < 8; p++)
+			if (arr9[p] != arr10[p])
+			{
+				cout << "your guess was wrong"<<endl;
+				break;
+			}
+		if ( p== 8)
+		{
+			cout << "your guess was right"<<endl;
+			score++;
+		
+	
+	}
+		char arr11[5] = { 'c','a','k','e','\0' };
+		char arr12[5];
+		int q;
+		cout << endl;
+		cout << "5) A delicious treat enjoyed on special occasions:      Hint: words 4" << endl;
+
+		cout << "Enter Guess: ";
+		cin >> arr10;
+						system("cls");
+
+		for (q=0; q < 4; q++)
+			if (arr11[q] != arr12[q])
+			{
+				cout << "your guess was wrong"<<endl;
+				break;
+			}
+		if ( q== 4)
+		{
+			cout << "your guess was right"<<endl;
+			score++;
+	
+}
+	char arr13[8] = { 'l','a','s','a','g','n','a','\0' };
+		char arr14[8];
+		int k;
+		cout << endl;
+		cout << "6) A classic and popular italian dish made with layers of pasta sauce and cheese:      Hint: words 7" << endl;
+
+		cout << "Enter Guess: ";
+		cin >> arr14;
+						system("cls");
+
+		for (k=0; k < 7; k++)
+			if (arr13[k] != arr14[k])
+			{
+				cout << "your guess was wrong"<<endl;
+				break;
+			}
+		if ( k== 7)
+		{
+			cout << "your guess was right"<<endl;
+			score++;
+	
+	
+}
+
+	char arr15[7] = { 'f','l','o','w','e','r','\0' };
+		char arr16[7];
+		int l;
+		cout << endl;
+		cout << "7) Found in nature, these colorful blossoms are a symbol of beauty:      Hint: words 6" << endl;
+
+		cout << "Enter Guess: ";
+		cin >> arr16;
+						system("cls");
+
+		for (l=0; l < 6; l++)
+			if (arr15[l] != arr16[l])
+			{
+				cout << "your guess was wrong"<<endl;
+				break;
+			}
+		if ( l== 6)
+		{
+			cout << "your guess was right"<<endl;
+			score++;
+}
+cout << "Final score: " << score << endl;
+}
+if (value == 8)
+			{
+
+		char arr1[10] = { 'p','i','n','e','a','p','p','l','e','\0' };
+		char arr2[10];
+		int i;
+		cout << endl;
+		cout << "1) A tropical fruit with hard outer layer and sweet inner flesh:      Hint: words 9" << endl;
+		cout << "Enter Guess: ";
+		cin >> arr2;
+						system("cls");
+
+		for (i=0; i < 9; i++)
+			if (arr1[i] != arr2[i])
+			{
+				cout << "your guess was wrong"<<endl;
+				break;
+			}
+		if (i == 9)
+		{
+			cout << "your guess was right"<<endl;
+			score++;
+		}
+	
+
+		char arr5[7] = { 'k','a','r','a','t','e','\0' };
+		char arr6[7];
+		int j;
+		cout << endl;
+		cout << "2) A tradiotional Japanese martial art that focus on strikes, kicks and blocks:      Hint: words 6" << endl;
+
+		cout << "Enter Guess: ";
+		cin >> arr6;
+						system("cls");
+
+		for (j=0; j < 6; j++)
+			if (arr5[j] != arr6[j])
+			{
+				cout << "your guess was wrong"<<endl;
+				break;
+			}
+		if ( j== 6)
+		{
+			cout << "your guess was right"<<endl;
+			
+		score++;
+		
+		}
+
+		char arr7[8] = { 'e','m','e','r','a','l','d','\0' };
+		char arr8[8];
+		int y;
+		cout << endl;
+		cout << "3) A beautiful gemstone used in jewelry:      Hint: words 7" << endl;
+
+		cout << "Enter Guess: ";
+		cin >> arr8;
+						system("cls");
+
+		for (y=0; y < 7; y++)
+			if (arr7[y] != arr8[y])
+			{
+				cout << "your guess was wrong"<<endl;
+				break;
+			}
+		if ( y== 7)
+		{
+			cout << "your guess was right"<<endl;
+			score++;
+		
+	}
+
+		char arr9[6] = { 's','n','a','k','e','\0' };
+		char arr10[6];
+		int p;
+		cout << endl;
+		cout << "4) A reptile with long body and no legs, often found in desserts:      Hint: words 5" << endl;
+
+		cout << "Enter Guess: ";
+		cin >> arr10;
+						system("cls");
+
+		for (p=0; p < 5; p++)
+			if (arr9[p] != arr10[p])
+			{
+				cout << "your guess was wrong"<<endl;
+				break;
+			}
+		if ( p== 5)
+		{
+			cout << "your guess was right"<<endl;
+			score++;
+		
+	
+	}
+
+		char arr11[4] = { 's','u','n','\0' };
+		char arr12[4];
+		int q;
+		cout << endl;
+		cout << "5) A celestial body that is a source of light and warmth for earth:      Hint: words 3" << endl;
+
+		cout << "Enter Guess: ";
+		cin >> arr12;
+						system("cls");
+
+		for (q=0; q < 3; q++)
+			if (arr11[q] != arr12[q])
+			{
+				cout << "your guess was wrong"<<endl;
+				break;
+			}
+		if ( q== 3)
+		{
+			cout << "your guess was right"<<endl;
+			score++;
+			
+	
+}
+
+	char arr13[7] = { 'w','r','e','n','c','h','\0' };
+		char arr14[7];
+		int k;
+		cout << endl;
+		cout << "6) A versatile tool used for tightening or loosening bolts and nuts:      Hint: words 6" << endl;
+
+		cout << "Enter Guess: ";
+		cin >> arr14;
+						system("cls");
+
+		for (k=0; k < 6; k++)
+			if (arr13[k] != arr14[k])
+			{
+				cout << "your guess was wrong"<<endl;
+				break;
+			}
+		if ( k== 6)
+		{
+			cout << "your guess was right"<<endl;
+			score++;
+	
+	
+}
+
+	char arr15[7] = { 'c','a','m','e','r','a','\0' };
+		char arr16[7];
+		int l;
+		cout << endl;
+		cout << "7) A small device used for capturing images:      Hint: words 6" << endl;
+
+		cout << "Enter Guess: ";
+		cin >> arr16;
+						system("cls");
+
+		for (l=0; l < 6; l++)
+			if (arr15[l] != arr16[l])
+			{
+				cout << "your guess was wrong"<<endl;
+				break;
+			}
+		if ( l== 6)
+		{
+			cout << "your guess was right"<<endl;
+			score++;
+}
+
+	char arr17[4] = { 'b','e','e','\0' };
+		char arr18[4];
+		int z;
+		cout << endl;
+		cout << "8) A flying insect known for producing honey:      Hint: words 3" << endl;
+
+		cout << "Enter Guess: ";
+		cin >> arr18;
+						system("cls");
+
+		for (z=0; z < 3; z++)
+			if (arr17[z] != arr18[z])
+			{
+				cout << "your guess was wrong"<<endl;
+				break;
+			}
+		if ( z== 3)
+		{
+			cout << "your guess was right"<<endl;
+			score++;}
+cout << "Final score: " << score << endl;
+}
+if (value == 9)
+			{
+		char arr1[7] = { 't','e','n','n','i','s','\0' };
+		char arr2[7];
+		int i;
+		cout << endl;
+		cout << "1) A sport played on a rectangular court with a net:      Hint: words 6" << endl;
+		cout << "Enter Guess: ";
+		cin >> arr2;
+						system("cls");
+
+		for (i=0; i < 6; i++)
+			if (arr1[i] != arr2[i])
+			{
+				cout << "your guess was wrong"<<endl;
+				break;
+			}
+		if (i == 6)
+		{
+			cout << "your guess was right"<<endl;
+			score++;
+		}
+	
+
+		char arr5[6] = { 'r','a','d','i','o','\0' };
+		char arr6[6];
+		int j;
+		cout << endl;
+		cout << "2) A device used for listening to music or audio:      Hint: words 5" << endl;
+
+		cout << "Enter Guess: ";
+		cin >> arr6;
+						system("cls");
+
+		for (j=0; j < 5; j++)
+			if (arr5[j] != arr6[j])
+			{
+				cout << "your guess was wrong"<<endl;
+				break;
+			}
+		if ( j== 5)
+		{
+			cout << "your guess was right"<<endl;
+			
+		score++;
+		
+		}
+
+		char arr7[6] = { 'l','e','m','o','n','\0' };
+		char arr8[6];
+		int y;
+		cout << endl;
+		cout << "3) A popular citrus fruit known for its tart flavour:      Hint: words 5" << endl;
+
+		cout << "Enter Guess: ";
+		cin >> arr8;
+						system("cls");
+
+		for (y=0; y < 5; y++)
+			if (arr7[y] != arr8[y])
+			{
+				cout << "your guess was wrong"<<endl;
+				break;
+			}
+		if ( y== 5)
+		{
+			cout << "your guess was right"<<endl;
+			score++;
+		
+	}
+
+		char arr9[5] = { 's','h','o','e','\0' };
+		char arr10[5];
+		int p;
+		cout << endl;
+		cout << "4) A type of footwear worn for casual or athletic activities:      Hint: words 4" << endl;
+
+		cout << "Enter Guess: ";
+		cin >> arr10;
+						system("cls");
+
+		for (p=0; p < 4; p++)
+			if (arr9[p] != arr10[p])
+			{
+				cout << "your guess was wrong"<<endl;
+				break;
+			}
+		if ( p== 4)
+		{
+			cout << "your guess was right"<<endl;
+			score++;
+		
+	
+	}
+
+		char arr11[4] = { 'p','i','e','\0' };
+		char arr12[4];
+		int q;
+		cout << endl;
+		cout << "5) A sweet baked dessert often filled with fruits or cream:      Hint: words 3" << endl;
+
+		cout << "Enter Guess: ";
+		cin >> arr10;
+						system("cls");
+
+		for (q=0; q < 3; q++)
+			if (arr11[q] != arr12[q])
+			{
+				cout << "your guess was wrong"<<endl;
+				break;
+			}
+		if ( q== 3)
+		{
+			cout << "your guess was right"<<endl;
+			score++;
+	
+}
+
+	char arr13[10] = { 'p','r','o','j','e','c','t','o','r','\0' };
+		char arr14[10];
+		int k;
+		cout << endl;
+		cout << "6) A device used for projecting images onto a screen for entertainment:      Hint: words 9" << endl;
+
+		cout << "Enter Guess: ";
+		cin >> arr14;
+						system("cls");
+
+		for (k=0; k < 9; k++)
+			if (arr13[k] != arr14[k])
+			{
+				cout << "your guess was wrong"<<endl;
+				break;
+			}
+		if ( k== 9)
+		{
+			cout << "your guess was right"<<endl;
+			score++;
+	
+	
+}
+
+	char arr15[8] = { 'k','e','t','c','h','u','p','\0' };
+		char arr16[8];
+		int l;
+		cout << endl;
+		cout << "7) A popular condiment made from crush tomatoes, herbs and spices:      Hint: words 7" << endl;
+
+		cout << "Enter Guess: ";
+		cin >> arr16;
+						system("cls");
+
+		for (l=0; l < 7; l++)
+			if (arr15[l] != arr16[l])
+			{
+				cout << "your guess was wrong"<<endl;
+				break;
+			}
+		if ( l== 7)
+		{
+			cout << "your guess was right"<<endl;
+			score++;
+}
+
+	char arr17[5] = { 'h','a','i','l','\0' };
+		char arr18[5];
+		int z;
+		cout << endl;
+		cout << "8) A natural phenomenon where frozen raindrops fall from the sky:      Hint: words 4" << endl;
+
+		cout << "Enter Guess: ";
+		cin >> arr18;
+						system("cls");
+
+		for (z=0; z < 4; z++)
+			if (arr17[z] != arr18[z])
+			{
+				cout << "your guess was wrong"<<endl;
+				break;
+			}
+		if ( z== 4)
+		{
+			cout << "your guess was right"<<endl;
+			score++;}
+
+				char arr19[7] = { 'c','h','e','r','r','y','\0' };
+		char arr20[7];
+		int m;
+		cout << endl;
+		cout << "9) A small round fruit often associated with color red:      Hint: words 6" << endl;
+
+		cout << "Enter Guess: ";
+		cin >> arr20;
+						system("cls");
+
+		for (m=0; m < 6; m++)
+			if (arr19[m] != arr20[m])
+			{
+				cout << "your guess was wrong"<<endl;
+				break;
+			}
+		if ( m== 6)
+		{
+			cout << "your guess was right"<<endl;
+			score++;}
+cout << "Final score: " << score << endl;
+}
+if (value == 10)
+			{
+		char arr1[4] = { 'c','a','r','\0' };
+		char arr2[4];
+		int i;
+		cout << endl;
+		cout << "1) A mode of transportation with four wheels, typically powered by an engine:      Hint: words 3" << endl;
+		cout << "Enter Guess: ";
+		cin >> arr2;
+						system("cls");
+
+		for (i=0; i < 3; i++)
+			if (arr1[i] != arr2[i])
+			{
+				cout << "your guess was wrong"<<endl;
+				break;
+			}
+		if (i == 3)
+		{
+			cout << "your guess was right"<<endl;
+			score++;
+		}
+	
+
+		char arr5[12] = { 't','h','e','r','m','o','m','e','t','e','r','\0' };
+		char arr6[12];
+		int j;
+		cout << endl;
+		cout << "2) A deviced used for measuring temperature:      Hint: words 11" << endl;
+
+		cout << "Enter Guess: ";
+		cin >> arr6;
+						system("cls");
+
+		for (j=0; j < 11; j++)
+			if (arr5[j] != arr6[j])
+			{
+				cout << "your guess was wrong"<<endl;
+				break;
+			}
+		if ( j== 11)
+		{
+			cout << "your guess was right"<<endl;
+			
+		score++;
+		
+		}
+
+		char arr7[5] = { 's','o','d','a','\0' };
+		char arr8[5];
+		int y;
+		cout << endl;
+		cout << "3) A sweet carbonated beverage enjoyed in various flavours:      Hint: words 4" << endl;
+
+		cout << "Enter Guess: ";
+		cin >> arr8;
+						system("cls");
+
+		for (y=0; y < 4; y++)
+			if (arr7[y] != arr8[y])
+			{
+				cout << "your guess was wrong"<<endl;
+				break;
+			}
+		if ( y== 4)
+		{
+			cout << "your guess was right"<<endl;
+			score++;
+		
+	}
+
+		char arr9[5] = { 'C','A','K','E','\0' };
+		char arr10[5];
+		int p;
+		cout << endl;
+		cout << "4) A delicious treat enjoyed on special occasions:      Hint: words" << endl;
+
+		cout << "Enter Guess: ";
+		cin >> arr10;
+						system("cls");
+
+		for (p=0; p < 4; p++)
+			if (arr9[p] != arr10[p])
+			{
+				cout << "your guess was wrong"<<endl;
+				break;
+			}
+		if ( p== 4)
+		{
+			cout << "your guess was right"<<endl;
+			score++;
+		
+	
+	}
+
+		char arr11[7] = { 'e','c','l','a','i','r','\0' };
+		char arr12[7];
+		int q;
+		cout << endl;
+		cout << "5) A cylindrical pastry filled with sweet cream or fruit:      Hint: words 6" << endl;
+
+		cout << "Enter Guess: ";
+		cin >> arr10;
+						system("cls");
+
+		for (q=0; q < 6; q++)
+			if (arr11[q] != arr12[q])
+			{
+				cout << "your guess was wrong"<<endl;
+				break;
+			}
+		if ( q== 6)
+		{
+			cout << "your guess was right"<<endl;
+			score++;
+	
+}
+
+	char arr13[5] = { 'o','w','l','\0' };
+		char arr14[5];
+		int k;
+		cout << endl;
+		cout << "6) A type of bird often associated with wisdom:      Hint: words 3" << endl;
+
+		cout << "Enter Guess: ";
+		cin >> arr14;
+						system("cls");
+
+		for (k=0; k < 3; k++)
+			if (arr13[k] != arr14[k])
+			{
+				cout << "your guess was wrong"<<endl;
+				break;
+			}
+		if ( k== 3)
+		{
+			cout << "your guess was right"<<endl;
+			score++;
+	
+	
+}
+
+	char arr15[7] = { 'r','e','c','o','r','d','\0' };
+		char arr16[7];
+		int l;
+		cout << endl;
+		cout << "7) A device used for playing music by rotating circular disk:      Hint: words 6" << endl;
+
+		cout << "Enter Guess: ";
+		cin >> arr16;
+						system("cls");
+
+		for (l=0; l < 6; l++)
+			if (arr15[l] != arr16[l])
+			{
+				cout << "your guess was wrong"<<endl;
+				break;
+			}
+		if ( l== 6)
+		{
+			cout << "your guess was right"<<endl;
+			score++;
+}
+
+	char arr17[6] = { 's','h','i','r','t','\0' };
+		char arr18[6];
+		int z;
+		cout << endl;
+		cout << "8) A type of clothing worn on the upper part of the body:      Hint: words 5" << endl;
+
+		cout << "Enter Guess: ";
+		cin >> arr18;
+						system("cls");
+
+		for (z=0; z < 5; z++)
+			if (arr17[z] != arr18[z])
+			{
+				cout << "your guess was wrong"<<endl;
+				break;
+			}
+		if ( z== 5)
+		{
+			cout << "your guess was right"<<endl;
+			score++;}
+
+				char arr19[5] = { 'd','o','v','e','\0' };
+		char arr20[5];
+		int m;
+		cout << endl;
+		cout << "9) A type of bird that symbolises peace:      Hint: words 4" << endl;
+
+		cout << "Enter Guess: ";
+		cin >> arr20;
+						system("cls");
+
+		for (m=0; m < 4; m++)
+			if (arr19[m] != arr20[m])
+			{
+				cout << "your guess was wrong"<<endl;
+				break;
+			}
+		if ( m== 4)
+		{
+			cout << "your guess was right"<<endl;
+			score++;}
+
+				char arr21[7] = { 'k','i','n','d','l','e','\0' };
+		char arr22[7];
+		int s;
+		cout << endl;
+		cout << "10) A popular handheld digital device used to read books:      Hint: words 6" << endl;
+
+		cout << "Enter Guess: ";
+		cin >> arr22;
+						system("cls");
+
+		for (s=0; s < 6; s++)
+			if (arr21[s] != arr22[s])
+			{
+				cout << "your guess was wrong"<<endl;
+				break;
+			}
+		if ( s== 6)
+		{
+			cout << "your guess was right"<<endl;
+			score++;}
+cout << "Final score: " << score << endl;
+}
+
+
+
+
+
+	}
+
